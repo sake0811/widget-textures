@@ -6,3 +6,4 @@ Paper grain overlays for Home Screen widgets (transparent PNGs, one per widget s
 The weekday and hour pictures for the Date widget, set in Anton (SIL Open Font License, see text/Anton-OFL.txt).
 text2/ is the current set: wider letters, hours right-aligned.
 text3/ is the current set: one type size for both lines (capitals and digits the same height).
+text4/ is the current set: 3-letter weekdays in capitals, the same height as the hour.
