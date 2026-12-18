@@ -9,3 +9,4 @@ text3/ is the current set: one type size for both lines (capitals and digits the
 text4/ is the current set: 3-letter weekdays in capitals, the same height as the hour.
 text5/ is the current set: 3-letter capital weekdays centered.
 text6/ is the current set: cream capital weekdays, mint hours.
+text7/ is the current set: cream capital weekdays, gold hours.
